@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 96" width="920" height="96" role="img" aria-label="Say hello any time. github.com/shubh-a11y">
+  <defs>
+    <style>
+      .pulse { animation: pulseDot 2.8s ease-in-out infinite; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect width="920" height="96" rx="18" fill="#0D1117"/>
+  <rect x="24" y="14" width="872" height="68" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="56" cy="48" r="5" fill="#3FB950" class="pulse"/>
+  <text x="74" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F0F6FC">Say hello any time.</text>
+  <text x="868" y="53" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="600" fill="#58A6FF">github.com/shubh-a11y</text>
+</svg>

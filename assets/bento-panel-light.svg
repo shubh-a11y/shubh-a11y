@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256" width="920" height="256" role="img" aria-label="Featured projects for Shubhang Singh">
+  <defs>
+    <style>
+      .fade { animation: fadeIn 0.65s ease both; }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(5px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .fade { animation: none !important; opacity: 1 !important; transform: none !important; }
+      }
+    </style>
+  </defs>
+  <rect width="920" height="256" rx="20" fill="#FFFFFF"/>
+  
+  <g class="fade" style="animation-delay:0.00s">
+    <clipPath id="projClip0">
+      <rect x="24" y="24" width="426" height="104" rx="16"/>
+    </clipPath>
+    <rect x="24" y="24" width="426" height="104" rx="16" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <g clip-path="url(#projClip0)">
+      <polygon points="412,24 450,24 450,62" fill="#F1E05A" opacity="0.88"/>
+    </g>
+    <text x="46" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2328">ShubhAI</text>
+    <text x="46" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636E">Multi-agent AI workspace with LangGraph &amp; RAG</text>
+    <circle cx="51" cy="106" r="4.5" fill="#F1E05A"/>
+    <text x="62" y="110" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1F2328">JavaScript</text>
+    <text x="428" y="110" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#59636E">★ 1</text>
+  </g>
+  <g class="fade" style="animation-delay:0.06s">
+    <clipPath id="projClip1">
+      <rect x="470" y="24" width="426" height="104" rx="16"/>
+    </clipPath>
+    <rect x="470" y="24" width="426" height="104" rx="16" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <g clip-path="url(#projClip1)">
+      <polygon points="858,24 896,24 896,62" fill="#3178C6" opacity="0.88"/>
+    </g>
+    <text x="492" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2328">ChainCred</text>
+    <text x="492" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636E">On-chain verifiable achievements on Soroban</text>
+    <circle cx="497" cy="106" r="4.5" fill="#3178C6"/>
+    <text x="508" y="110" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1F2328">TypeScript</text>
+    <text x="874" y="110" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#59636E">★ 1</text>
+  </g>
+  <g class="fade" style="animation-delay:0.12s">
+    <clipPath id="projClip2">
+      <rect x="24" y="138" width="426" height="104" rx="16"/>
+    </clipPath>
+    <rect x="24" y="138" width="426" height="104" rx="16" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <g clip-path="url(#projClip2)">
+      <polygon points="430,138 450,138 450,158" fill="#F1E05A" opacity="0.88"/>
+    </g>
+    <text x="46" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2328">Kernel-Guarded-AI</text>
+    <text x="46" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636E">Zero-trust LLM access with PostgreSQL RLS/CLS</text>
+    <circle cx="51" cy="220" r="4.5" fill="#F1E05A"/>
+    <text x="62" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1F2328">JavaScript</text>
+    <text x="428" y="224" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#59636E">★ 0</text>
+  </g>
+  <g class="fade" style="animation-delay:0.18s">
+    <clipPath id="projClip3">
+      <rect x="470" y="138" width="426" height="104" rx="16"/>
+    </clipPath>
+    <rect x="470" y="138" width="426" height="104" rx="16" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <g clip-path="url(#projClip3)">
+      <polygon points="876,138 896,138 896,158" fill="#3178C6" opacity="0.88"/>
+    </g>
+    <text x="492" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1F2328">Room-Booking-GraphQL-API</text>
+    <text x="492" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636E">GraphQL backend API for room reservations</text>
+    <circle cx="497" cy="220" r="4.5" fill="#3178C6"/>
+    <text x="508" y="224" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1F2328">TypeScript</text>
+    <text x="874" y="224" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#59636E">★ 0</text>
+  </g>
+</svg>
